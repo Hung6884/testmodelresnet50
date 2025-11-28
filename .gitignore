@@ -1,0 +1,84 @@
+# ----------------------------------------
+# 1. MÔI TRƯỜNG ẢO (VIRTUAL ENVIRONMENT)
+# ----------------------------------------
+# Quan trọng nhất: Không bao giờ đẩy thư viện lên git
+venv/
+.venv/
+env/
+.env/
+
+# ----------------------------------------
+# 2. FILE PYTHON RÁC
+# ----------------------------------------
+# Các file compiled tự động sinh ra khi chạy code
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ----------------------------------------
+# 3. DỮ LIỆU & DATASET (NẶNG - KHÔNG ĐẨY)
+# ----------------------------------------
+# Folder chứa dataset ảnh (CASIA, ảnh test...)
+casia/
+casia_aligned/
+datasets/
+data/
+
+# Các file nén
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Các file ảnh test (nếu bạn không muốn public ảnh cá nhân)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+# Ngoại trừ ảnh demo (nếu muốn giữ lại thì bỏ comment dòng dưới)
+# !demo_images/*.jpg
+
+# ----------------------------------------
+# 4. MODEL & TRỌNG SỐ (WEIGHTS - RẤT NẶNG)
+# ----------------------------------------
+# File model PyTorch
+*.pth
+*.pt
+
+# File model ONNX (InsightFace)
+*.onnx
+
+# File embedding đã trích xuất (file .pkl 900MB của bạn)
+*.pkl
+*.pickle
+
+# Các thư mục chứa checkpoint
+checkpoints/
+checkpoints_resnet50/
+models/
+weights/
+
+# ----------------------------------------
+# 5. CẤU HÌNH IDE & HỆ ĐIỀU HÀNH
+# ----------------------------------------
+# VS Code setting
+.vscode/
+
+# PyCharm setting
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# File hệ thống Windows/Mac
+Thumbs.db
+.DS_Store
+
+# ----------------------------------------
+# 6. LOGS & OUTPUT
+# ----------------------------------------
+*.log
+runs/
+results/
+video_ketqua.mp4
+output.mp4
